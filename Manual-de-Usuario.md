@@ -1,1 +1,1 @@
-M
+Manual de usuario detallado que explique los pasos necesarios para utilizar el programa.
