@@ -5,6 +5,8 @@ El cliente permite programar la frecuencia (diaria, semanal o mensual), hora y e
 
 Por otra parte, sel servidor se encarga de mantener en una base de datos la información de los clientes conectados al servicio (IP) y las firmas (hash) de los archivos que se tienen como "peligrosos" para la simulación, así como de recibir todas las detecciones que realizan los clientes para registrarlas en la base de datos y llevar un registro de ellos. También permite mostrar datos de los clientes y de los archivos que cada cliente ha detectado.
 
+
+## Referencias
 Para obtener los archivos de un directorio: https://www.tutorialspoint.com/python/os_listdir.htm
 
 Para calcular hash MD5: https://living-sun.com/es/python/707864-python-generating-a-md5-hash-of-a-file-using-hashlib-python-python-3x-hash-md5.html
