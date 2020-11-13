@@ -3,8 +3,12 @@
 Este proyecto consiste en una estructura cliente servidor elaborada en Python, con conexión a MySQL y que utiliza MD5 para obtener el hash de diferentrs archivos del sistema de archivos de windows con el fin de simular la detección de archivos peligrosos (virus) que realiza un sistema Anti-virus.
 El cliente permite programar la frecuencia (diaria, semanal o mensual), hora y el tipo de escaneo que se desea realizar en el equipo (completo o de una carpeta específica), el cual analizará todos los archivos que se encuentran dentro de la carpeta o de todo el sistema según la selección del usuario y mostrará una ventana con las rutas de los archivos peligrosos que se han encontrado al finalizar el escaneo. De igual manera se puede ejecutar un escaneo inmediato sin necesidad de programar uno.
 
-Por otra parte, sel servidor se encarga de mantener en una base de datos la información de los clientes conectados al servicio (IP) y las firmas (hash) de los archivos que se tienen como "peligrosos" para la simulación, así como de recibir todas las detecciones que realizan los clientes para registrarlas en la base de datos y llevar un registro de ellos. También permite mostrar datos de los clientes y de los archivos que cada cliente ha detectado.
+Por otra parte, el servidor se encarga de mantener en una base de datos la información de los clientes conectados al servicio (IP) y las firmas (hash) de los archivos que se tienen como "peligrosos" para la simulación, así como de recibir todas las detecciones que realizan los clientes para registrarlas en la base de datos y llevar un registro de ellos. También permite mostrar datos de los clientes y de los archivos que cada cliente ha detectado.
 
+##Objetivos
+Crear un servidor que permita la conexión de clientes para enviarle las firmas de archivos peligrosos y reciba las firmas de los detectados.
+
+Crear un cliente que tenga acceso al servidor para que con las firmas de archivos peligrosos enviadas realice un escaneo en su computadora en busca de archivos peligrosos y luego envié las firmas al servidor.
 
 ## Referencias
 Para obtener los archivos de un directorio: https://www.tutorialspoint.com/python/os_listdir.htm
