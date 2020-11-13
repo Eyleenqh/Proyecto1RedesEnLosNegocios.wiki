@@ -5,7 +5,7 @@ El cliente permite programar la frecuencia (diaria, semanal o mensual), hora y e
 
 Por otra parte, el servidor se encarga de mantener en una base de datos la información de los clientes conectados al servicio (IP) y las firmas (hash) de los archivos que se tienen como "peligrosos" para la simulación, así como de recibir todas las detecciones que realizan los clientes para registrarlas en la base de datos y llevar un registro de ellos. También permite mostrar datos de los clientes y de los archivos que cada cliente ha detectado.
 
-##Objetivos
+## Objetivos
 Crear un servidor que permita la conexión de clientes para enviarle las firmas de archivos peligrosos y reciba las firmas de los detectados.
 
 Crear un cliente que tenga acceso al servidor para que con las firmas de archivos peligrosos enviadas realice un escaneo en su computadora en busca de archivos peligrosos y luego envié las firmas al servidor.
