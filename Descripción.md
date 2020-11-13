@@ -17,3 +17,6 @@ Para crear ventanas con tkinter y otros atributos de tkinter:
 
 * https://programacionpython80889555.wordpress.com/2020/06/23/listas-desplegables-combobox-en-python-con-tkinter/
 
+Para buscar entre todas las carpetas y sub-carpetas del sistema: https://www.python.org/dev/peps/pep-0471/
+
+Para la elaboración de hilos: https://www.geeksforgeeks.org/start-and-stop-a-thread-in-python/
