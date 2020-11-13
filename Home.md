@@ -23,6 +23,14 @@ Para crear ventanas con tkinter y otros atributos de tkinter:
 
 * https://programacionpython80889555.wordpress.com/2020/06/23/listas-desplegables-combobox-en-python-con-tkinter/
 
+* https://docs.python.org/3/library/dialog.html
+
 Para buscar entre todas las carpetas y sub-carpetas del sistema: https://www.python.org/dev/peps/pep-0471/
 
 Para la elaboración de hilos: https://www.geeksforgeeks.org/start-and-stop-a-thread-in-python/
+
+Para obtener y manipular fecha y hora: 
+
+* https://micro.recursospython.com/recursos/como-obtener-la-fecha-y-hora-actual.html#:~:text=La%20funci%C3%B3n%20est%C3%A1ndar%20datetime.,la%20fecha%20y%20hora%20actual.&text=Podemos%20acceder%20individualmente%20a%20los%20valores%20de%20la%20fecha.
+
+* https://python-para-impacientes.blogspot.com/2014/02/operaciones-con-fechas-y-horas.html
