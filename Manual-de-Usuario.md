@@ -108,9 +108,13 @@ Para el cliente se requieren las siguientes librerías:
 * setuptools
 * six
 
+El siguiente paso consiste en la creación de la base de datos que utiliza el servidor. Para ello se debe ejecutar MySQL Workbench o simplemente el shell de MySQL y ejecutar el script de la base de datos que se encuentra en el repositorio.
+
 ### Setup Base de datos desde MySQL Workbench
 
-Se abre MySQL Workbench 8.0 y se selecciona la opcion de agregar una nueva conexión. Una vez establecida la conexion se procede a crear la base de datos, donde solamente se tiene que tomar el documento bdProyecto1Redes.sql y ejecutarlo.
+Se abre MySQL Workbench 8.0 y se selecciona la opción de agregar una nueva conexión. Una vez establecida la conexión se procede a crear la base de datos, donde solamente se tiene que tomar el documento bdProyecto1Redes.sql y ejecutarlo.
+
+Para generar firmas de archivos peligrosos las cuales se deben ingresar en la base de datos, en el proyecto ServidorProyectoRedes, se encuentra el documento CalcularHash.py, en el cual solo se tiene que actualizar la ruta de la carpeta donde se encuentran los archivos seleccionados como peligrosos y después darle click derecho al documento y la opción "Run'CalcularHash'", lo cual le imprimirá en consola los inserts con el nombre del archivo y su firma. Una vez teniendo todo los inserts de los archivos peligrosos se copian y se pegan en el script de la base de datos y se ejecutan.
 
 Una vez creada, se debe acceder a la carpeta del proyecto ServidorProyectoRedes, luego buscar y abrir el archivo Configuracion.py y cambiar las credenciales necesarias para que pueda realizar la conexión con la base de datos de acuerdo a la dirección, usuario, contraseña y puerto del servidor de base de datos que este utilizando.
 
