@@ -52,6 +52,9 @@ Una vez seleccionada, el escaneo se realizará y se mostrará en el campo de tex
 ![Imagen datos escanear ahora cliente](https://github.com/Eyleenqh/Proyecto1RedesEnLosNegocios/blob/main/Img/DatosEscanearAhora.PNG)
 
 
+El escaneo completo funciona igual que el programado con la diferencia de que se ejecuta de manera inmediata.
+
+
 Una vez finalizado el escaneo, pueden ocurrir 2 cosas:
 
 * Que no se encuentren amenazas.
