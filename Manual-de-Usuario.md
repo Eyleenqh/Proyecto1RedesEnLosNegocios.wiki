@@ -34,12 +34,12 @@ En la parte superior se encuentran las opciones que permiten programar un escane
 
 ![Imagen seleccionar carpeta cliente](https://github.com/Eyleenqh/Proyecto1RedesEnLosNegocios/blob/main/Img/ClienteEscogerCarpeta.PNG)
 
-Una vez que se selecciona la carpeta en esta ventana, el programa habrá programado un escaneo para dicha carpeta que se repetirá cada vez que se cumpla la hora y frecuencia seleccionadas, por lo que se mostrará parte de la información de los datos seleccionados en los campos de texto.
+Una vez que se selecciona la carpeta en esta ventana, el programa habrá programado un escaneo para dicha carpeta que se repetirá cada vez que se cumpla la hora y frecuencia seleccionadas, por lo que se mostrará parte de la información de los datos seleccionados en los campos de texto. Si la hora en la que se programa el escaneo es menor a la hora actual entonces se realizará inmediatamente y se actualizará la fecha del próximo escaneo.
 
 ![Imagen datos programa escaneo cliente](https://github.com/Eyleenqh/Proyecto1RedesEnLosNegocios/blob/main/Img/DatosCuandoPrograma.PNG)
 
 
-En caso de haber seleccionado la opción de "Completo", el sistema programará un escaneo para la raíz del sistema de archivos en el que se encuentra almacenado el proyecto, por lo que la ruta que se muestra en la parte de "Ruta de carpeta para escaneo programado" se mostraría el nombre o la letra de identificación del dispositivo de almacenamiento (Ej: "C:/").
+En caso de haber seleccionado la opción de "Completo", el sistema programará un escaneo para la raíz del sistema de archivos en el que se encuentra almacenado el proyecto, por lo que la ruta que se muestra en la parte de "Ruta de carpeta para escaneo programado" se mostraría el nombre o la letra de identificación del dispositivo de almacenamiento (Ej: "C:/"). Si la hora en la que se programa el escaneo es menor a la hora actual entonces se realizará inmediatamente y se actualizará la fecha del próximo escaneo.
 
 
 En la parte inferior de la ventana se presenta la opción para ejecutar un escaneo de manera inmediata.
@@ -65,3 +65,74 @@ Una vez finalizado el escaneo, pueden ocurrir 2 cosas:
 
 ![Imagen si amenazas cliente](https://github.com/Eyleenqh/Proyecto1RedesEnLosNegocios/blob/main/Img/ReportePositivoEscaneo.PNG)
 
+
+## Manual Técnico
+Software Requerido
+
+* Python 3.8
+* PyCharm (Es un editor para archivos de Python y otros, pero se podría utilizar otro editor)
+* MySql Server 8.0
+* En caso de desear interfaz gráfica para utilizar Mysql -> MySQL Workbench 8.0 CE
+
+### Para instalar y modificar el proyecto
+
+Primeramente se debe clonar este repositorio (si el clona es por HTTPS se utiliza la Url https://github.com/Eyleenqh/Proyecto1RedesEnLosNegocios.git ) o bien, descargar el código comprimido.
+
+Una vez descargado o clonado, para poder realizar cambios al proyecto es necesario utilizar un editor que permita modificar los archivos de extensión .py, para lo cual se utilizó PyCharm por las funcionalidades que provee para ejecutar Python. Lo siguiente que se debe hacer es:
+
+* Abrir el proyecto que desea ejecutar (SevidorProyectoRedes o ClienteProyectoRedes) 
+* Dentro de PyCharm, se debe verificar que se tenga un intérprete configurado tanto para el proyecto de servidor como para el de cliente. Para ello se debe proceder a la pestaña File -> Settings -> nombreDelProyecto -> Python Interpreter y, en caso de no tener uno, seleccionar un interprete de Python para el proyecto. 
+
+![Paquetes que instalados](https://github.com/Eyleenqh/Proyecto1RedesEnLosNegocios/blob/main/Img/paketesServidor.PNG)
+
+* Seguidamente y en la misma ventana que se nos mostró para agregar el intérprete, a la extrema derecha se tiene un símbolo de "+" en el cual se pueden descargar e instalar librerías al proyecto. 
+
+![Instalar un paquete](https://github.com/Eyleenqh/Proyecto1RedesEnLosNegocios/blob/main/Img/instalarPaquete.PNG)
+
+Para el servidor se requiere tener las siguientes librerías:
+
+* EasyTkinter
+* future
+* mysql-connector-python
+* pip
+* protobuf
+* setuptools
+* six
+
+Para el cliente se requieren las siguientes librerías:
+
+* EasyTkinter
+* future
+* pip
+* protobuf
+* setuptools
+* six
+
+### Setup Base de datos desde MySQL Workbench
+
+Se abre MySQL Workbench 8.0 y se selecciona la opcion de agregar una nueva conexión. Una vez establecida la conexion se procede a crear la base de datos, donde solamente se tiene que tomar el documento bdProyecto1Redes.sql y ejecutarlo.
+
+Una vez creada, se debe acceder a la carpeta del proyecto ServidorProyectoRedes, luego buscar y abrir el archivo Configuracion.py y cambiar las credenciales necesarias para que pueda realizar la conexión con la base de datos de acuerdo a la dirección, usuario, contraseña y puerto del servidor de base de datos que este utilizando.
+
+### Ejecutar el proyecto
+Cuando todos los requerimientos estén instalados y listos, se podrá ejecutar la aplicación siguiendo los siguientes pasos:
+
+Para el Servidor:
+
+1. Abrir el ServidorProyectoRedes desde PyCharm
+2. Click derecho sobre el archivo "main.py"
+3. Se selecciona la opción "Run".
+
+![Run Servidor](https://github.com/Eyleenqh/Proyecto1RedesEnLosNegocios/blob/main/Img/RunServer.png)
+
+Para el Cliente:
+1. Abrir el ClienteProyectoRedes desde PyCharm
+2. Click derecho sobre el archivo "main.py"
+3. Se selecciona la opción "Run".
+ 
+![Run Cliente](https://github.com/Eyleenqh/Proyecto1RedesEnLosNegocios/blob/main/Img/RunCliente.png)
+
+### Resultados
+Una vez que se tienen los proyectos corriendo, el Servidor mostrará una ventana con 2 botones que permitirán mostrar tanto los clientes que se han conectado al servicio como los datos de los archivos que cada cliente ha detectado.
+
+Por otro lado, el cliente mostrará varias opciones para hacer posible la programación y la ejecución inmediata de los escaneos, también tendra la seccion donde muestra la ruta del directorio qe se va a escanear y en caso de programar el escaneo los datos que se utilizaran para realizarlo. Para descripciones más gráficas, acceda al manual de usuario.
