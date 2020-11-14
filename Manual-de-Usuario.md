@@ -10,7 +10,7 @@ Como Servidor:
 
 La vista cuenta con una sección donde se mostraran datos y  dos botones.
 
-![Imagen donde se registra usuario](link)
+![Imagen ventana inicial servidor](https://github.com/Eyleenqh/Proyecto1RedesEnLosNegocios/blob/main/Img/InicioServidor.PNG)
 
 
 Como Cliente:
