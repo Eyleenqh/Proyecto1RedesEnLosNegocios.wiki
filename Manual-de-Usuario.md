@@ -23,7 +23,7 @@ Por otra parte, si se selecciona el botón "Ver Archivos", la misma ventana most
 ![Imagen ver archivos servidor](https://github.com/Eyleenqh/Proyecto1RedesEnLosNegocios/blob/main/Img/ServidosVerArchivos.PNG)
 
 
-### Como cliente:
+### Como Cliente:
 
 La ventana del cliente cuenta con los siguientes elementos:
 
@@ -62,8 +62,3 @@ Una vez finalizado el escaneo, pueden ocurrir 2 cosas:
 
 ![Imagen si amenazas cliente](https://github.com/Eyleenqh/Proyecto1RedesEnLosNegocios/blob/main/Img/ReportePositivoEscaneo.PNG)
 
-
-
-
-En caso 
-Como Cliente:
